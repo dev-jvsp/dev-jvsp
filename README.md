@@ -71,7 +71,7 @@ Currently studying Java, data structures and object-oriented programming.
 <img src="https://img.shields.io/badge/email-111111?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://www.instagram.com/jv_sanp/">
+<a href="https://www.instagram.com/jojss__/">
 <img src="https://img.shields.io/badge/Instagram-111111?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
