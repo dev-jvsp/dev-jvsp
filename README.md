@@ -2,7 +2,7 @@
 
 <img src="https://criticalhits.com.br/wp-content/uploads/2020/10/Rui_using_his_Blood_Demon_Art.jpg" width="60%"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=2000&color=8B0000&center=true&vCenter=true&width=435&lines=</>+dev-jvsp;</>+Software+Developer;</>+Systems+Information+Student"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=2000&color=8B0000&center=true&vCenter=true&width=435&lines=</>+dev-jvsp;</>+Software+Developer;</>+Information+Systems+Student"/>
 
 </div>
 
